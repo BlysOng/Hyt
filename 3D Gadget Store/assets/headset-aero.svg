@@ -1,0 +1,50 @@
+<svg viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hyt Aero headset illustration">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#7FE8C5" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#7FE8C5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="band" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DBDEE6"/>
+      <stop offset="100%" stop-color="#AEB4C4"/>
+    </linearGradient>
+    <linearGradient id="cupBack" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#C7CCDA"/>
+      <stop offset="100%" stop-color="#9CA3B5"/>
+    </linearGradient>
+    <linearGradient id="cupFront" x1="15%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#E9EBF1"/>
+      <stop offset="100%" stop-color="#C7CCDA"/>
+    </linearGradient>
+    <radialGradient id="cushion" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#9CA3B5"/>
+      <stop offset="100%" stop-color="#7C8296"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="240" cy="366" rx="128" ry="18" fill="#000" opacity="0.35" filter="url(#soft)"/>
+  <circle cx="240" cy="205" r="185" fill="url(#glow)"/>
+
+  <!-- headband -->
+  <path d="M108,214 C118,86 362,86 372,214" fill="none" stroke="url(#band)" stroke-width="30" stroke-linecap="round"/>
+  <path d="M108,214 C118,86 362,86 372,214" fill="none" stroke="#7FE8C5" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- right (back) cup -->
+  <g transform="translate(345,236)">
+    <rect x="-46" y="-58" width="92" height="128" rx="34" fill="url(#cupBack)"/>
+    <ellipse cx="0" cy="6" rx="27" ry="42" fill="url(#cushion)"/>
+  </g>
+
+  <!-- left (front) cup -->
+  <g transform="translate(135,242)">
+    <rect x="-50" y="-62" width="100" height="136" rx="36" fill="url(#cupFront)"/>
+    <ellipse cx="-4" cy="4" rx="30" ry="46" fill="url(#cushion)"/>
+    <path d="M-34,-40 q30,-16 58,4" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="34" cy="-40" r="5" fill="#7FE8C5"/>
+    <rect x="-50" y="-62" width="100" height="136" rx="36" fill="none" stroke="#7FE8C5" stroke-opacity="0.55" stroke-width="2"/>
+  </g>
+  
+</svg>
